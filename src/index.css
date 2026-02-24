@@ -1,0 +1,182 @@
+* {
+  font-family: "Diplomata SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+a{
+  text-decoration: none;
+}
+
+    /* Gradient Background */
+    .bg-gradient {
+      background: linear-gradient(135deg, #ff512f, #dd2476);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.966), rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1550547660-d9450f859349');
+      background-size: cover;
+      background-position: center;
+    }
+
+nav{
+  background-image: linear-gradient(black,rgba(0, 0, 0, 0.527));
+}
+
+ .hov-big:hover {
+transform: scale(1.2);
+ }
+
+ .hov-big{
+    transition: transform 0.3s ease;
+
+ }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Best Seller Cards */
+    .food-card img {
+      height: 220px;
+      object-fit: cover;
+     }
+ 
+    .food-card:hover {
+      transform: translateY(-5px);
+      transition: 0.3s ease;
+    }
+
+    /* Section spacing */
+    section {
+      padding: 80px 0;
+    }
+
+
+    /* ............................recipe-page.................................... */
+     .bg-gradient {
+      background: linear-gradient(135deg, #ff512f, #dd2476);
+    }
+
+    .recipe-hero {
+      min-height: 50vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0, 0, 0, 0.822)),
+        url('https://images.unsplash.com/photo-1493770348161-369560ae357d');
+      background-size: cover;
+      background-position: center;
+    }
+
+
+.simple-food-card {
+  transition: transform 0.3s ease;
+}
+
+.simple-food-card:hover {
+  transform: scale(1.1);
+}
+
+/* Image fit */
+.simple-food-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+
+/* about-page */
+ 
+    .hero-about {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0, 0, 0, 0.801)),
+        url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+
+    /* conatct-page */
+
+    .contact-hero {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0, 0, 0, 0.795)),
+        url('https://images.unsplash.com/photo-1723744909903-53cf91ed7599?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI2fHx8ZW58MHx8fHx8');
+      background-size: cover;
+      background-position: center;
+    }
+
+    section { padding: 80px 0; }
+
+
+    /* ...........................singledetail page css ...............................*/    
+/* Card */
+.recipe-card{
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+
+/* Image */
+.recipe-img{
+  height: 100%;
+  object-fit:cover ;
+  transition: 0.4s;
+}
+.recipe-img:hover{
+  transform: scale(1.1);
+}
+
+.meal-badge{
+  background: linear-gradient(45deg,#ff512f,#dd2476);
+  padding: 6px 15px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Rating */
+.rating i{
+  color: #ffc107;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.rating i:hover{
+  transform: scale(1.2);
+}
+
+/* Buttons */
+.order-btn{
+  background: linear-gradient(45deg,#36d1dc,#5b86e5);
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+/* bestseller
+ */
+
+ .best-hero{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.541),rgba(17, 16, 16, 0.849)),
+  url("https://images.unsplash.com/photo-1536329639134-ade172b2fea0?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        background-size: cover;
+      background-position: center;
+ }
+
+
+
+ /* for cart */
+  .cart-item:hover {
+      transform: scale(1.02);
+      transition: 0.3s ease;
+    }
+    .price-badge {
+      background: linear-gradient(45deg, #ff512f, #dd2476);
+    }
